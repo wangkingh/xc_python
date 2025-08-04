@@ -1,0 +1,52 @@
+# —— CMake 生成目录 ——
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# —— 可执行文件 / 动态库 / 临时目标 ——
+bin/
+lib/
+*.exe
+*.out
+*.dll
+*.so
+*.dylib
+*.a
+*.o
+*.obj
+*.pch
+*.pdb
+
+# —— CUDA 生成的中间文件 ——
+*.cubin
+*.cu.*.cpp
+*.fatbin.*
+*.nvcc.*
+
+# —— Python 相关 ——
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+dist/
+build/  # 避免 Python 和 CMake 同名冲突，可根据需要删
+
+# —— VSCode / CLion / Xcode 等 IDE 配置 ——
+.vscode/
+.idea/
+*.sw?
+*.user
+*.suo
+*.vcxproj*
+*.launch
+
+# —— 日志 & 临时文件 ——
+*.log
+*.tmp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+

@@ -1,0 +1,1 @@
+../bin/xc_for_large -A VV.AAKH.U.txt -B VV.ABNH.U.txt -O output -C 500
